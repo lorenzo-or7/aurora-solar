@@ -1,0 +1,12 @@
+# Antes: crie um repositório PUBLICO e VAZIO chamado aurora-solar em https://github.com/new
+# Execute os comandos na pasta extraída, no PowerShell:
+
+git init
+git branch -M main
+git add .
+git commit -m "Initial commit: Aurora Solar demo"
+git remote add origin https://github.com/lorenzo-or7/aurora-solar.git
+git push -u origin main
+
+# Depois: Settings > Pages > Source > GitHub Actions
+# Site: https://lorenzo-or7.github.io/aurora-solar/
